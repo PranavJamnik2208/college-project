@@ -1,0 +1,105 @@
+/* src/index.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Professional Color Palette - Light Theme */
+@layer base {
+  :root {
+    --primary-color: #5b7cff;
+    --secondary-color: #858ff6;
+    --accent-color: #22c55e;
+    --danger-color: #ef4444;
+    --warning-color: #f59e0b;
+    --neutral-dark: #171717;
+    --neutral-light: #fafafa;
+  }
+
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply bg-neutral-50 text-neutral-900;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+}
+
+/* Professional Buttons */
+@layer components {
+  .btn-primary {
+    @apply bg-gradient-primary text-white font-semibold py-2 px-6 rounded-lg hover:shadow-lg hover:shadow-primary-500/50 transition-all active:scale-95;
+  }
+
+  .btn-secondary {
+    @apply bg-secondary-500 text-white font-semibold py-2 px-6 rounded-lg hover:bg-secondary-600 transition-all active:scale-95;
+  }
+
+  .btn-accent {
+    @apply bg-accent-500 text-white font-semibold py-2 px-6 rounded-lg hover:bg-accent-600 transition-all active:scale-95;
+  }
+
+  .btn-danger {
+    @apply bg-danger-500 text-white font-semibold py-2 px-6 rounded-lg hover:bg-danger-600 transition-all active:scale-95;
+  }
+
+  .card-glass {
+    @apply bg-white/10 backdrop-blur-2xl border border-white/20 rounded-2xl p-6;
+  }
+
+  .input-field {
+    @apply w-full bg-white/5 border border-primary-200 rounded-lg px-4 py-3 text-neutral-900 placeholder-neutral-400 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-all;
+  }
+
+  .badge-primary {
+    @apply inline-block bg-primary-100 text-primary-800 px-3 py-1 rounded-full text-xs font-semibold;
+  }
+
+  .badge-success {
+    @apply inline-block bg-accent-100 text-accent-800 px-3 py-1 rounded-full text-xs font-semibold;
+  }
+
+  .badge-danger {
+    @apply inline-block bg-danger-100 text-danger-800 px-3 py-1 rounded-full text-xs font-semibold;
+  }
+
+  .badge-warning {
+    @apply inline-block bg-warning-100 text-warning-800 px-3 py-1 rounded-full text-xs font-semibold;
+  }
+}
+
+/* Smooth Transitions */
+@layer utilities {
+  .transition-smooth {
+    @apply transition-all duration-300 ease-in-out;
+  }
+
+  .glass-effect {
+    @apply bg-white/10 backdrop-blur-xl border border-white/20;
+  }
+
+  .text-gradient {
+    @apply bg-gradient-to-r from-primary-500 to-accent-500 bg-clip-text text-transparent;
+  }
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(91, 124, 255, 0.5);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(91, 124, 255, 0.8);
+}
+
+
